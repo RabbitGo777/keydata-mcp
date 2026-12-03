@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RabbitGo777/keydata",
+  "title": "keydata.shop: Polymarket and exchange order flow",
+  "description": "Free SQL over Polymarket 5/15-min crypto up/down markets with Binance, Bybit, OKX, Coinbase data",
+  "version": "0.1.0",
+  "websiteUrl": "https://keydata.shop/ai",
+  "repository": {
+    "url": "https://github.com/RabbitGo777/keydata-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://keydata.shop/static/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://keydata.shop/mcp"
+    }
+  ]
+}

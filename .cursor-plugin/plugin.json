@@ -1,0 +1,14 @@
+{
+  "name": "keydata",
+  "description": "Free remote MCP server: read-only SQL over the newest 30 days of Polymarket 5- and 15-minute crypto up/down markets, next to Binance, Bybit, OKX and Coinbase books and trades and the Chainlink settlement feed, as 10-second bars. No sign-up, no key.",
+  "version": "0.1.0",
+  "author": {
+    "name": "keydata.shop"
+  },
+  "homepage": "https://keydata.shop/ai",
+  "repository": "https://github.com/RabbitGo777/keydata-mcp",
+  "license": "MIT",
+  "keywords": ["polymarket", "prediction-markets", "crypto", "market-data", "order-book", "binance", "bybit", "okx", "coinbase", "chainlink", "duckdb", "sql"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}
