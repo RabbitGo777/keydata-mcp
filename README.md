@@ -47,7 +47,7 @@ Any other client that speaks MCP over Streamable HTTP takes the same URL.
 
 ## What is in it
 
-Six coins: BTC, ETH, SOL, XRP, DOGE and BNB. The window holds the newest 30 days: a new day arrives daily
+Seven coins: BTC, ETH, SOL, XRP, DOGE, BNB and HYPE (HYPE from 2026-12-02). The window holds the newest 30 days: a new day arrives daily
 and the oldest one leaves.
 
 | Table | Contents |
